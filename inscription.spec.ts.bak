@@ -7,7 +7,7 @@ import { test } from '@playwright/test';
 const MY_SCHEDULE: { [key: number]: { name: string, time: string }[] } = {
   0: [{ name: "LM Core", time: "11:00" }],  
   1: [{ name: "Body Sculpt", time: "12:15" }, { name: "LM Core", time: "19:15" }],
-  2: [{ name: "100% fessiers", time: "18:30" }],
+  2: [{ name: "Body Sculpt", time: "13:00" },{ name: "100% fessiers", time: "18:30" }],
   4: [{ name: "Fitness Hyrox", time: "12:15" }, { name: "100% Abdos", time: "18:15" },{ name: "Cardio sculpt", time: "18:45" }],
   5: [{ name: "Yoga Vinyasa niveau avancé", time: "12:15" }, { name: "Yoga Vinyasa niveau avancé", time: "18:15" }],
   6: [{ name: "Yoga Vinyasa niveau avancé", time: "13:30" }, { name: "Méditation", time: "14:30" }],
